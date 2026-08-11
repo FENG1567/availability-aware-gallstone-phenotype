@@ -1,0 +1,7 @@
+﻿Availability state,n,S4 treatment
+Radiology source available,363,Evaluated by S1
+Discharge source available,372,Evaluated by S2
+At least one target source,393,Primary S4 population
+Both target sources,342,Paired source-complementarity population
+Neither target source,89,UNAVAILABLE; excluded from primary performance
+Text available but no gallstone mention,14,AVAILABLE_NOT_MENTIONED; retained separately from unavailable

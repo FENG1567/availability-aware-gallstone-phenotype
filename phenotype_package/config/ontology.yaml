@@ -1,0 +1,153 @@
+# ontology.yaml — protocol_frozen_v1 (FROZEN)
+# 多轴 ontology：胆石症语义标注
+version: v1
+frozen_date_utc: 2026-08-09T00:20:00Z
+note: 所有轴在查看独立测试结果前冻结；修订需新版本并记录。
+
+axes:
+  subtype:            # 亚型轴（可多选并存）
+    - id: S1
+      code: GB_CALCULUS
+      label: 胆囊结石
+      definition: 胆囊内结石/胆石症 (gallbladder calculus, cholelithiasis, cholecystolithiasis, gallstone in gallbladder)
+    - id: S2
+      code: CBD_CALCULUS
+      label: 胆总管/肝外胆管结石
+      definition: 胆总管或肝外胆管结石 (choledocholithiasis, common bile duct stone, hepatic duct calculus)
+    - id: S3
+      code: IHD_CALCULUS
+      label: 肝内胆管结石
+      definition: 肝内胆管结石 (intrahepatic duct calculus, hepatolithiasis)
+    - id: S4
+      code: CYSTIC_CALCULUS
+      label: 胆囊管/残端结石
+      definition: 胆囊管结石或胆囊管残端/残株结石 (cystic duct stone, cystic duct stump stone)
+    - id: S5
+      code: CALCULOUS_CHOLECYSTITIS
+      label: 结石性胆囊炎
+      definition: 胆石与胆囊炎在同一断言范围内共现 (calculous cholecystitis, gallstone with cholecystitis)
+    - id: S6
+      code: STONE_COMPLICATION
+      label: 结石相关梗阻/胆管炎/胰腺炎及其他并发症
+      definition: 结石导致梗阻 (biliary obstruction)、胆管炎 (cholangitis)、胆石性胰腺炎 (gallstone pancreatitis) 或相关并发症，需与结石存在因果/伴随语境
+    - id: S7
+      code: SLUDGE
+      label: 胆泥/微小结石
+      definition: 胆泥 (biliary sludge)、微小结石 (microlithiasis)——单独标注，不自动并入 S1
+    - id: S8
+      code: NO_STONE
+      label: 明确无胆石
+      definition: 有判断能力的明确否定（如 "no gallstones"、"no evidence of cholelithiasis"）
+
+  assertion:           # 断言轴
+    - id: A1
+      code: POSITIVE
+      label: 肯定
+      definition: 明确存在 (present, seen, noted, consistent with)
+    - id: A2
+      code: NEGATIVE
+      label: 否定
+      definition: 明确不存在且否定有判断范围 (no, without, absent, not identified, no evidence of)
+    - id: A3
+      code: INDETERMINATE
+      label: 不确定
+      definition: 模糊/未定论 (indeterminate, equivocal, cannot exclude, too small to characterize)
+    - id: A4
+      code: CONDITIONAL
+      label: 条件性
+      definition: 假设/疑似/排除性语境 (rule out, query, ?gallstone, suspected, vs., differential)
+    - id: A5
+      code: UNABLE
+      label: 不可评估
+      definition: 技术原因无法评估 (nondiagnostic, limited study, poor visualization)
+
+  temporality:         # 时间轴
+    - id: T1
+      code: CURRENT
+      label: 当前
+      definition: 检查/文书时点存在
+    - id: T2
+      code: RECENT_PRIOR
+      label: 近期索引前
+      definition: 近期既往（如 days ago, recent, last week），与索引住院相关但早于入院
+    - id: T3
+      code: REMOTE_HISTORY
+      label: 远期史
+      definition: 既往病史 (history of, past medical history, previously)
+    - id: T4
+      code: RESOLVED_DURING
+      label: 住院中已解决
+      definition: 住院期间取出/排出/切除后消失 (retrieved, passed, removed during admission, status post extraction)
+    - id: T5
+      code: FUTURE
+      label: 未来计划
+      definition: 计划/建议 (planned, recommended, to follow up)
+    - id: T6
+      code: UNKNOWN
+      label: 不明
+      definition: 无法判断时态
+
+  experiencer:         # 体验者轴
+    - id: E1
+      code: PATIENT
+      label: 患者本人
+    - id: E2
+      code: OTHER
+      label: 他人
+      definition: 家族史/他人 (family history, spouse, mother)
+    - id: E3
+      code: UNKNOWN
+      label: 不明
+
+  postop:              # 术后轴
+    - id: P1
+      code: NONE
+      label: 无术后语境
+    - id: P2
+      code: PRE_OP
+      label: 术前
+      definition: 检查/文书发生于手术前
+    - id: P3
+      code: POST_CHOLECYSTECTOMY
+      label: 胆囊切除后
+      definition: status post cholecystectomy（无残余结石语境）
+    - id: P4
+      code: POST_EXPECTED_CHANGE
+      label: 预期术后改变
+      definition: 术后预期影像改变（如术后积液、夹闭线）
+    - id: P5
+      code: RESIDUAL_RECURRENT
+      label: 残余或复发
+      definition: 残余胆管结石/复发结石 (retained stone, residual stone, recurrent)
+    - id: P6
+      code: UNKNOWN
+      label: 不明
+
+  presentation:        # 呈现轴
+    - id: PR1
+      code: SYMPTOMATIC
+      label: 明确有症状
+      definition: 与胆石相关症状明确关联（胆绞痛、右上腹痛等）
+    - id: PR2
+      code: ASYMPTOMATIC
+      label: 明确无症状
+      definition: 明确表述无症状
+    - id: PR3
+      code: INCIDENTAL
+      label: 明确偶发
+      definition: 明确偶发发现 (incidental finding, noted incidentally)
+    - id: PR4
+      code: UNSPECIFIED
+      label: 未说明
+
+mapping:
+  primary:                       # 主映射（冻结）
+    positive: [S1, S2, S3, S4, S5, S6, S7]  # 任一亚型阳性实体
+    positive_conditions: assertion in [POSITIVE] and temporality in [CURRENT, RESOLVED_DURING] and experiencer in [PATIENT, UNKNOWN] and postop != POST_CHOLECYSTECTOMY_only
+    negative: assertion in [NEGATIVE] with scoped target (明确否定)
+    not_forced_negative: [probable/条件性, 未提及, 历史(REMOTE_HISTORY 且无当前), 单纯术后(POST_CHOLECYSTECTOMY 无残余), 不可判定(INDETERMINATE/UNABLE)]
+  relaxed:                       # 宽松映射（敏感性）
+    positive_conditions: primary 基础上 assertion in [POSITIVE, CONDITIONAL(probable)]
+  boundary:                      # 边界分析
+    unmentioned: 独立层（未提及 ≠ 阴性）
+    indeterminate: best-case/worst-case 界限

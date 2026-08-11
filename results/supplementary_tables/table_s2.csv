@@ -1,0 +1,8 @@
+﻿Frozen T1 state,Test n,Historical operational binary label,Primary availability eligibility
+Positive,201,1,Eligible if a target source exists
+Unmentionable,148,0,Eligible only when a target source exists
+Explicit negative,61,0,Eligible
+Postoperative only,42,0,Eligible if a target source exists
+Historical only,16,0,Eligible if a target source exists
+Indeterminate,14,0,Eligible if a target source exists
+Total,482,201 positive; 281 nonpositive,393 eligible; 89 source-unavailable

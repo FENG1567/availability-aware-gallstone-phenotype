@@ -1,0 +1,25 @@
+{
+  "source": "RESTRICTED_INPUT_NOT_DISTRIBUTED/test_predictions_all.parquet",
+  "source_mtime": null,
+  "seed": 20260811,
+  "bootstrap_replicates_unweighted": 20000,
+  "bootstrap_replicates_weighted": 5000,
+  "n_all": 482,
+  "n_at_least_one": 393,
+  "n_dual": 342,
+  "n_both_unavailable": 89,
+  "n_explicit_states": 262,
+  "files": [
+    "availability_aware_performance.csv",
+    "availability_reference_prediction_crosstab.csv",
+    "binary_reference_mapping.csv",
+    "corrected_paired_comparisons_with_ci.csv",
+    "state_specific_detection.csv",
+    "temporal_group_differences.csv",
+    "temporal_group_performance_complete.csv",
+    "test_sampling_layers.csv",
+    "tfidf_metric_reconciliation.json",
+    "tfidf_test_calibration_10bins.csv",
+    "weighted_performance_reaudit.csv"
+  ]
+}

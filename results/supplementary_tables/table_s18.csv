@@ -1,0 +1,4 @@
+﻿Metric,"Early group, n=287","Late group, n=195",Early minus late difference (95% bootstrap CI)
+TP/FP/FN/TN,106/19/28/134,55/13/12/115,Not applicable
+Sensitivity,0.791,0.821,-0.030 (-0.142 to 0.089)
+Specificity,0.876,0.898,-0.023 (-0.097 to 0.051)

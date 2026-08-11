@@ -1,0 +1,10 @@
+﻿Scenario,Result,Interpretation
+Primary at least-one-source,Sens 0.801; spec 0.833; PPV 0.834,Protocol-aligned text-observable population
+Historical all-test operational,Sens 0.801; spec 0.886; PPV 0.834,Includes 89 unavailable records in nonpositive cell
+Dual-source,Sens 0.790; spec 0.820; PPV 0.831,Both target sources present
+Definite-state positive vs explicit negative,Sens 0.801; spec 0.738; PPV 0.910,Narrower state-defined question
+Hajek weighted primary,Sens 0.778; spec 0.781; PPV 0.826,Candidate-frame target; ESS 202.5
+Weight truncation at 1/99 and 5/95,Identical,No observed weight crossed empirical cut points
+Alternative 24/48/72-hour windows,Not executable,Frozen extraction did not retain alternative windows; no zero result generated
+Historical/postoperative exclusions,Reported in archived sensitivity registry,Definition sensitivity only; not substituted for primary
+Demographic and care-context interactions,No multiplicity-adjusted interaction detected,Exploratory; 20 small cells suppressed

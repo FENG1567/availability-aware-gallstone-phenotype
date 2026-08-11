@@ -1,0 +1,51 @@
+system,code,standardized,title,anchor_type,in_mimic_procedures,note
+ICD10,0FT40ZZ,0FT40ZZ,Resection of Gallbladder Open Approach,cholecystectomy,Y,dict-confirmed
+ICD10,0FT44ZZ,0FT44ZZ,Resection of Gallbladder Percutaneous Endoscopic Approach,cholecystectomy,Y,dict-confirmed
+ICD10,0F798DZ,0F798DZ,Dilation of Bile Duct with Intraluminal Device Percutaneous Endoscopic,ERCP,Y,dict-confirmed
+ICD10,0F798ZZ,0F798ZZ,Dilation of Bile Duct Percutaneous Endoscopic,ERCP,Y,dict-confirmed
+ICD10,0F793DZ,0F793DZ,Dilation of Bile Duct with Intraluminal Device Percutaneous,ERCP,Y,dict-confirmed
+ICD10,0F793ZZ,0F793ZZ,Dilation of Bile Duct Percutaneous,ERCP,Y,dict-confirmed
+ICD10,0F790DZ,0F790DZ,Dilation of Common Bile Duct with Intraluminal Device Open,ERCP,Y,dict-confirmed
+ICD10,0F790ZZ,0F790ZZ,Dilation of Common Bile Duct Open,ERCP,Y,dict-confirmed
+ICD10,0F797DZ,0F797DZ,Dilation of Bile Duct with Intraluminal Device Via Natural Opening,ERCP,Y,dict-confirmed
+ICD10,0FC98ZZ,0FC98ZZ,Extirpation of Matter from Common Bile Duct Percutaneous Endoscopic,biliary_extraction,Y,dict-confirmed
+ICD10,0FC78ZZ,0FC78ZZ,Extirpation of Matter from Cystic Duct,biliary_extraction,Y,dict-confirmed
+ICD10,0FC88ZZ,0FC88ZZ,Extirpation of Matter from Cystic Duct Endoscopic,biliary_extraction,Y,dict-confirmed
+ICD10,0FC93ZZ,0FC93ZZ,Extirpation of Matter from Common Bile Duct Percutaneous,biliary_extraction,Y,dict-confirmed
+ICD10,0FC94ZZ,0FC94ZZ,Extirpation of Matter from Common Bile Duct Percutaneous Endoscopic,biliary_extraction,Y,dict-confirmed
+ICD10,0FC90ZZ,0FC90ZZ,Extirpation of Matter from Common Bile Duct Open,biliary_extraction,Y,dict-confirmed
+ICD10,0FC80ZZ,0FC80ZZ,Extirpation of Matter from Cystic Duct Open,biliary_extraction,Y,dict-confirmed
+ICD10,0FB40ZX,0FB40ZX,Excision of Gallbladder Open Diagnostic,cholecystectomy_related,Y,not in MIMIC dict
+ICD10,0FB44ZX,0FB44ZX,Excision of Gallbladder Percutaneous Endoscopic Diagnostic,cholecystectomy_related,Y,not in MIMIC dict
+ICD9,51.10,51.10,ERCP unspecified,ERCP,N,not in MIMIC v3.1 procedures (no ICD9 51.x)
+ICD9,51.22,51.22,Cholecystectomy,cholecystectomy,N,not in MIMIC v3.1 procedures
+ICD9,51.23,51.23,Laparoscopic cholecystectomy,cholecystectomy,N,not in MIMIC v3.1 procedures
+ICD9,51.41,51.41,Common duct exploration for removal of calculus,biliary_extraction,N,not in MIMIC v3.1 procedures
+ICD9,51.85,51.85,Endoscopic sphincterotomy,ERCP,N,not in MIMIC v3.1 procedures
+ICD9,51.87,51.87,Endoscopic insertion of stent into bile duct,biliary_stent,N,not in MIMIC v3.1 procedures
+ICD9,51.88,51.88,Endoscopic removal of calculus from bile duct,biliary_extraction,N,not in MIMIC v3.1 procedures
+HCPCS,47562,47562,Laparoscopic cholecystectomy,cholecystectomy,Y(952 events),CPT
+HCPCS,47563,47563,Laparoscopic cholecystectomy with cholangiography,cholecystectomy,Y(41 events),CPT
+HCPCS,47564,47564,Laparoscopic cholecystectomy with choledochoscopy,cholecystectomy,Y(3 events),CPT
+HCPCS,47579,47579,Unlisted laparoscopic procedure biliary tract,cholecystectomy_related,Y(3 events),CPT
+HCPCS,47600,47600,Cholecystectomy open,cholecystectomy,Y(4 events),CPT
+HCPCS,43260,43260,ERCP diagnostic,ERCP,Y(75 events),CPT
+HCPCS,43261,43261,ERCP with biopsy,ERCP,Y(185 events),CPT
+HCPCS,43262,43262,ERCP with sphincterotomy,ERCP,Y(1073 events),CPT
+HCPCS,43263,43263,ERCP with stent placement,ERCP,Y(4 events),CPT
+HCPCS,43264,43264,ERCP with removal of calculi,ERCP_extraction,Y(965 events),CPT
+HCPCS,43265,43265,ERCP with removal of calculi other,ERCP_extraction,Y(57 events),CPT
+HCPCS,43266,43266,ERCP with dilation,ERCP,Y(17 events),CPT
+HCPCS,43267,43267,ERCP with biliary stent placement,ERCP,Y(1 events),CPT
+HCPCS,43268,43268,ERCP with pancreatic stent placement,ERCP,Y(280 events),CPT
+HCPCS,43269,43269,ERCP with removal of foreign body,ERCP,Y(213 events),CPT
+HCPCS,43270,43270,ERCP with optical endomicroscopy,ERCP,Y(7 events),CPT
+HCPCS,43271,43271,ERCP with manometry,ERCP,Y(145 events),CPT
+HCPCS,43272,43272,ERCP with ablation,ERCP,Y(8 events),CPT
+HCPCS,43273,43273,ERCP with endoscopic cannulation,ERCP,Y(58 events),CPT
+HCPCS,43274,43274,ERCP with stent placement biliary,ERCP,Y(394 events),CPT
+HCPCS,43275,43275,ERCP with pancreatic stent,ERCP,Y(190 events),CPT
+HCPCS,43276,43276,ERCP with stent exchange,ERCP,Y(137 events),CPT
+HCPCS,43277,43277,ERCP with balloon dilation,ERCP,Y(42 events),CPT
+HCPCS,43278,43278,ERCP with ablation tumor,ERCP,Y(13 events),CPT
+HCPCS,43279,43279,ERCP with sphincterotomy + pancreatic duct,ERCP,Y(5 events),CPT

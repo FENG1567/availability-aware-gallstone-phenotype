@@ -1,0 +1,12 @@
+﻿Measure,Estimate,Interpretation
+Reviewed index admissions,"2,456",Patient-level index admissions
+Raw T1 agreement,91.1%,"2,237/2,456"
+Cohen kappa,0.871 (95% CI 0.856-0.886),"Agreement, not clinical validity"
+Gwet AC1,0.711,Chance-adjusted agreement
+Subtype Jaccard,0.902,Multilabel overlap
+"Hidden-repeat consistency, A/B",95.8% / 94.1%,Within-agent quality control
+Any structured-field discrepancy,"1,392 (56.7%)",Trigger for third-agent review
+T1-status discrepancy,219,Subset of adjudicated cases
+Adopt reviewer A / reviewer B,582 / 575,Adjudication disposition
+Reconstructed,235,Supported final label reconstructed
+Unresolved after adjudication,0,No record excluded for adjudication nonresponse

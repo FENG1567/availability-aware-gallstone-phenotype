@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+"title": " annotation output",
+  "type": "object",
+  "required": [
+    "local_case_id",
+    "availability_state",
+    "multiclass_label",
+    "assertion",
+    "temporality",
+    "experiencer",
+    "anatomic_subtype",
+    "evidence_offsets",
+    "reviewer_role",
+    "contract_version"
+  ],
+  "properties": {
+    "local_case_id": {
+      "type": "string"
+    },
+    "availability_state": {
+      "enum": [
+        "OBSERVED",
+        "PARTIAL_COVERAGE",
+        "UNAVAILABLE"
+      ]
+    },
+    "multiclass_label": {
+      "enum": [
+        "CURRENT_DEFINITE",
+        "CURRENT_PROBABLE",
+        "HISTORICAL_ONLY",
+        "POSTOPERATIVE_ONLY",
+        "EXPLICIT_NEGATIVE",
+        "NOT_MENTIONED",
+        "INDETERMINATE"
+      ]
+    },
+    "assertion": {
+      "type": "string"
+    },
+    "temporality": {
+      "type": "string"
+    },
+    "experiencer": {
+      "type": "string"
+    },
+    "anatomic_subtype": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_offsets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "document_source",
+          "start",
+          "end"
+        ],
+        "properties": {
+          "document_source": {
+            "type": "string"
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "rule_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "reviewer_role": {
+      "type": "string"
+    },
+    "contract_version": {
+      "const": "R1.1"
+    }
+  }
+}

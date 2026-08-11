@@ -1,0 +1,47 @@
+# index_window.yaml — protocol_frozen_v1 (FROZEN)
+
+version: v1
+frozen_date_utc: 2026-08-09T00:20:00Z
+
+observation_window:
+  definition: MIMIC-IV 数据覆盖期内全部住院（全可用历史）
+  note: 患者日期已移位；anchoring 基于相对时间与 anchor_year_group，不基于真实日历
+
+index_admission:
+  definition: 预定义观察期内满足任一候选来源的首个住院（按 admittime 升序）
+  candidate_sources:
+    - S1_radiology_rule: 放射文本规则阳性
+    - S2_discharge_rule: 出院文本规则阳性
+    - S3_icd_concept_set: diagnoses_icd 命中胆石概念集
+    - S4_procedure_anchor: 手术/ERCP 锚点（仅用于选择路径与锚点分析）
+  tie_breaking:            # 同日多记录定序（冻结）
+    radiology:
+      - primary: charttime asc
+      - secondary: storetime asc
+      - tertiary: hash(local_document_id) asc (稳定排序, 缺失时间排最后)
+    discharge_notes:
+      - primary: note_seq asc
+      - secondary: charttime asc
+      - tertiary: hash(local_document_id) asc
+    cross_type_same_day: text_before_code (可审计原则)
+
+main_window:
+  start: index_admission.admittime
+  end: index_admission.dischtime
+  boundary: inclusive
+  radiology_inclusion: charttime 或 storetime 在窗口内
+  discharge_inclusion: note.local_encounter_id == index_admission.local_encounter_id
+  sensitivity_windows:   # 仅敏感性，禁止事后挑选
+    - win_24h: [admittime - 24h, dischtime + 24h]
+    - win_48h: [admittime - 48h, dischtime + 48h]
+    - win_72h: [admittime - 72h, dischtime + 72h]
+
+age_handling:
+  rule: anchor_age 按官方语义（去标识后近似年龄，anchor_age + anchor_year 不用于推算真实日历年龄）
+  adult_threshold: anchor_age >= 18
+  anchor_year_group: 用于时间外验证分组，非真实年份
+
+population_layers:
+  main_text_layer: 索引窗口内至少 1 份目标文书（放射 或 出院）
+  no_text_layer: 无目标文本层——单独报告为选择偏差层，不默认为阴性
+  pediatric_exclusion: 儿科另行定义，不混入主队列（anchor_age < 18 排除于主分析，可作扩展分析）

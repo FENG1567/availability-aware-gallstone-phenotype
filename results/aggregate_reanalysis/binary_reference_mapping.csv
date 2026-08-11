@@ -1,0 +1,7 @@
+reference_T1,reference_label,n,operational_meaning
+historical_only,0,16,Nonpositive; Not disease-negative
+indeterminate,0,14,Nonpositive; Not disease-negative
+negative,0,61,Nonpositive; Not disease-negative
+positive,1,201,Positive
+postop_only,0,42,Nonpositive; Not disease-negative
+unmentionable,0,148,Nonpositive; Not disease-negative

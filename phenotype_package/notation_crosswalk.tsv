@@ -1,0 +1,17 @@
+symbol,definition
+S1,Frozen R1.1 radiology text rule
+S2,Frozen R1.1 discharge-text rule
+S3,ICD-9 574*/ICD-10 K80* structured comparator
+S4,S1 OR S2 composite text phenotype
+PROC_CCY,Cholecystectomy clinical anchor
+PROC_ERCP,ERCP clinical anchor
+PROC_OTHER,Other biliary-procedure anchor
+ML_EXP,Exploratory TF-IDF logistic model
+GS_SUBTYPE_1,Presentation alias for frozen ontology subtype S1 (GB_CALCULUS; gallbladder calculus)
+GS_SUBTYPE_2,Presentation alias for frozen ontology subtype S2 (CBD_CALCULUS; common bile duct or extrahepatic duct calculus)
+GS_SUBTYPE_3,Presentation alias for frozen ontology subtype S3 (IHD_CALCULUS; intrahepatic duct calculus)
+GS_SUBTYPE_4,Presentation alias for frozen ontology subtype S4 (CYSTIC_CALCULUS; cystic-duct or cystic-duct-stump calculus)
+GS_SUBTYPE_5,Presentation alias for frozen ontology subtype S5 (CALCULOUS_CHOLECYSTITIS)
+GS_SUBTYPE_6,Presentation alias for frozen ontology subtype S6 (STONE_COMPLICATION)
+GS_SUBTYPE_7,Presentation alias for frozen ontology subtype S7 (SLUDGE; not automatically merged with gallbladder calculus)
+GS_SUBTYPE_8,Presentation alias for frozen ontology subtype S8 (NO_STONE; scoped explicit negative)

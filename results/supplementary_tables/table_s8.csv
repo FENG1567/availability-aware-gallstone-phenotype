@@ -1,0 +1,9 @@
+﻿Candidate scope,Sensitivity,Specificity,Frozen decision
+S1 impression only,0.287,0.986,Not selected
+S1 findings plus impression,0.428,0.978,Not selected
+S1 full radiology report,0.488,0.947,Selected
+S2 diagnosis section only,0.267,0.990,Not selected
+S2 diagnosis plus hospital course,0.272,0.989,Not selected
+S2 full discharge document,0.757,0.941,Selected
+S4 in development,0.900,0.909,R1.1 frozen after development-only corrections
+S4 in tuning,0.818,0.879,No further change

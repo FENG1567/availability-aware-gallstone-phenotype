@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "Availability-aware gallstone computational phenotype"
+type: software
+version: "R1.1"
+date-released: 2026-08-12
+repository-code: "https://github.com/FENG1567/availability-aware-gallstone-phenotype"
+url: "https://github.com/FENG1567/availability-aware-gallstone-phenotype"
+license: MIT
+authors:
+  - family-names: Feng
+    given-names: Shuo
+  - family-names: Shi
+    given-names: Chao
+  - family-names: Liu
+    given-names: Tianming
+  - family-names: Ding
+    given-names: Haoran
+  - family-names: Hang
+    given-names: Fenghe
+  - family-names: Huang
+    given-names: Zhenghao
+  - family-names: Meng
+    given-names: Xianzhi
+keywords:
+  - computational phenotyping
+  - clinical natural language processing
+  - gallstone disease
+  - electronic health records
+  - missing clinical text

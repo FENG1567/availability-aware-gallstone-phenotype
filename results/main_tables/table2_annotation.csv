@@ -1,0 +1,8 @@
+﻿Measure,Value,Interpretation
+Raw T1 agreement,91.1%,"2,237/2,456"
+Cohen kappa,0.871 (0.856-0.886),"Agreement, not clinical validity"
+Gwet AC1,0.711,Chance-adjusted agreement
+Subtype Jaccard,0.902,Multilabel overlap
+Any structured-field discrepancy,"1,392 (56.7%)",Third-agent review trigger
+T1-status discrepancy,219,Subset of adjudications
+Adopt A / adopt B / reconstruct,582 / 575 / 235,Final disposition

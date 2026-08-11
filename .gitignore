@@ -1,0 +1,33 @@
+# Restricted and patient-level data
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.db
+*.sqlite
+raw_data/
+restricted/
+patient_level/
+evidence_spans/
+split_lists/
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+ssh_config
+
+# Local paths, caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+reproduced_figures/
+results/reanalysis_run/
+.DS_Store
+Thumbs.db

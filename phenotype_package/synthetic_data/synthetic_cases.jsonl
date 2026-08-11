@@ -1,0 +1,12 @@
+{"local_patient_id": "SYN001", "local_encounter_id": "E001", "document_source": "radiology", "text": "Several mobile gallstones are present in the gallbladder.", "expected": 1}
+{"local_patient_id": "SYN002", "local_encounter_id": "E002", "document_source": "radiology", "text": "No gallstone is identified on this examination.", "expected": 0}
+{"local_patient_id": "SYN003", "local_encounter_id": "E003", "document_source": "discharge", "text": "Remote history of gallstones without current evidence.", "expected": null}
+{"local_patient_id": "SYN004", "local_encounter_id": "E004", "document_source": "discharge", "text": "Status after cholecystectomy; no residual stone documented.", "expected": null}
+{"local_patient_id": "SYN005", "local_encounter_id": "E005", "document_source": "radiology", "text": "Possible tiny calculus near the gallbladder neck.", "expected": null}
+{"local_patient_id": "SYN006", "local_encounter_id": "E006", "document_source": "radiology", "text": "A renal stone is present; the gallbladder is unremarkable.", "expected": 0}
+{"local_patient_id": "SYN007", "local_encounter_id": "E007", "document_source": "radiology", "text": "Gallbladder sludge without a discrete stone.", "expected": 0}
+{"local_patient_id": "SYN008", "local_encounter_id": "E008", "document_source": "discharge", "text": "A common bile duct stone was removed during this admission.", "expected": 1}
+{"local_patient_id": "SYN009", "local_encounter_id": "E009", "document_source": "discharge", "text": "The patient's parent previously underwent surgery for gallstones.", "expected": 0}
+{"local_patient_id": "SYN010", "local_encounter_id": "E010", "document_source": null, "text": null, "expected": null}
+{"local_patient_id": "SYN011", "local_encounter_id": "E011", "raw_code": "K80.20", "code_version": "10", "expected": 1}
+{"local_patient_id": "SYN012", "local_encounter_id": "E012", "raw_code": " 574.10 ", "code_version": "9", "expected": 1}

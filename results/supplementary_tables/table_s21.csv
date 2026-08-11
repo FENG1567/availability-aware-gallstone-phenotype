@@ -1,0 +1,5 @@
+﻿Database,Verified status,Structured denominator,Concept matches,Patient/admission/stay,Semantic boundary
+eICU,EXECUTABLE_NATIVE_ICD,"4,536,567 parseable tokens","2,015 tokens",253/254/276,Mixed ICD-9/10; multicoded cells parsed; picklists not free text
+NWICU,EXECUTABLE_NATIVE_ICD,"371,807 diagnosis rows",402 rows,257/287/NA,Declared ICD-10; procedureevents not procedure ICD
+SICdb,EXECUTABLE_NATIVE_ICD,"27,059 ICD10Main rows",227 rows,213/227/NA,Structured main ICD separated from text-like diagnoses
+HiRID,NOT_APPLICABLE,Required diagnosis modality absent,No zero-case result,NA,Not a negative control and not external validation

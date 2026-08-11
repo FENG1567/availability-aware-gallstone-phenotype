@@ -1,0 +1,17 @@
+# rules.yaml - stage5 frozen rules (R1)
+version: R1
+frozen_date_utc: 2026-08-09T21:26:15Z
+rule_chain_order:
+  - R1.EXCL (exclusion: renal/bladder/salivary/pancreatic stone, appendicolith, fecalith, polyp, adenomyomatosis, porcelain gallbladder)
+  - R1.FAM (family history -> not patient)
+  - R1.HIST (history only, no current negation -> historical)
+  - R1.NEG (scoped negation -> negative)
+  - R1.COND (rule-out/suspected/possible -> conditional, not positive)
+  - R1.POS (positive; RESOLVED still positive; POSTOP context recorded)
+dictionary: dictionary.csv (D1)
+aggregation: sentence -> section -> document -> patient (index admission window)
+patient_positive: any positive hit in any radiology OR discharge document of index admission
+S1_section_variants: impression_only | findings_impression | full
+S2_section_variants: diagnosis_only | diag_course | full
+copy_forward: flagged via COPYFWD patterns; does not auto-invalidate (documented)
+sludge: ENTITY_SLUDGE counts as positive (S7 per ontology); 'sludge or stone' ambiguity -> COND path

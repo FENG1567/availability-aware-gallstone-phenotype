@@ -1,0 +1,4 @@
+{
+ "norm_rule": "strip non-alnum, uppercase",
+ "tested": true
+}

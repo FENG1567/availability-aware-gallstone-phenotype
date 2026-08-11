@@ -1,0 +1,5 @@
+﻿Contrast,Metric,Difference,95% CI,Discordant cells S4/comparator
+S4-S1,Sensitivity,+0.260,+0.196 to +0.324,47/0
+S4-S1,Specificity,-0.081,-0.125 to -0.041,13/0
+S4-S2,Sensitivity,+0.122,+0.077 to +0.171,22/0
+S4-S2,Specificity,-0.062,-0.102 to -0.027,10/0

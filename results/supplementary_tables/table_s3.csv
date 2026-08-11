@@ -1,0 +1,9 @@
+﻿Stage,Admissions,Unique patients,Definition
+Source extract,"546,028",Not identifiable from the available submission files,Before time-validity exclusion
+Valid adult admissions,"545,853","223,382",Excluded 175 invalid/conflicting admission-discharge times
+Candidate hits before cross-source deduplication,"S1 25,204; S2 26,417; S3 10,865; procedure 14,553",Not additive,A single admission may appear in several sources
+Patient-level candidate frame,"28,363","28,363",One earliest qualifying index admission per candidate patient
+Reviewed sample,"2,456","2,456",Mutually exclusive realized review sample
+Development / tuning / test review records,"1,484 / 490 / 482",Same,Frozen patient-hash split
+Primary availability-eligible locked test,393,393,At least one target text source
+Dual-source locked test,342,342,Both target text sources

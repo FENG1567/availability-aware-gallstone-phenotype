@@ -1,0 +1,221 @@
+{
+ "version": "v1",
+ "frozen_date_utc": "2026-08-09T00:20:00Z",
+ "axes": {
+  "subtype": [
+   {
+    "id": "S1",
+    "code": "GB_CALCULUS",
+    "label": "胆囊结石",
+    "definition": "胆囊内结石/胆石症 (gallbladder calculus, cholelithiasis, cholecystolithiasis)"
+   },
+   {
+    "id": "S2",
+    "code": "CBD_CALCULUS",
+    "label": "胆总管/肝外胆管结石",
+    "definition": "choledocholithiasis, common bile duct stone, hepatic duct calculus"
+   },
+   {
+    "id": "S3",
+    "code": "IHD_CALCULUS",
+    "label": "肝内胆管结石",
+    "definition": "intrahepatic duct calculus, hepatolithiasis"
+   },
+   {
+    "id": "S4",
+    "code": "CYSTIC_CALCULUS",
+    "label": "胆囊管/残端结石",
+    "definition": "cystic duct stone, cystic duct stump stone"
+   },
+   {
+    "id": "S5",
+    "code": "CALCULOUS_CHOLECYSTITIS",
+    "label": "结石性胆囊炎",
+    "definition": "calculous cholecystitis, gallstone with cholecystitis in same assertion scope"
+   },
+   {
+    "id": "S6",
+    "code": "STONE_COMPLICATION",
+    "label": "结石相关梗阻/胆管炎/胰腺炎及其他并发症",
+    "definition": "biliary obstruction, cholangitis, gallstone pancreatitis causally/temporally linked to stone"
+   },
+   {
+    "id": "S7",
+    "code": "SLUDGE",
+    "label": "胆泥/微小结石",
+    "definition": "biliary sludge, microlithiasis - separately coded, NOT auto merged into S1"
+   },
+   {
+    "id": "S8",
+    "code": "NO_STONE",
+    "label": "明确无胆石",
+    "definition": "scoped definite negative (no gallstones, no evidence of cholelithiasis)"
+   }
+  ],
+  "assertion": [
+   {
+    "id": "A1",
+    "code": "POSITIVE",
+    "label": "肯定"
+   },
+   {
+    "id": "A2",
+    "code": "NEGATIVE",
+    "label": "否定"
+   },
+   {
+    "id": "A3",
+    "code": "INDETERMINATE",
+    "label": "不确定"
+   },
+   {
+    "id": "A4",
+    "code": "CONDITIONAL",
+    "label": "条件性",
+    "definition": "rule out, query, ?gallstone, suspected, differential"
+   },
+   {
+    "id": "A5",
+    "code": "UNABLE",
+    "label": "不可评估",
+    "definition": "nondiagnostic, limited study, poor visualization"
+   }
+  ],
+  "temporality": [
+   {
+    "id": "T1",
+    "code": "CURRENT",
+    "label": "当前"
+   },
+   {
+    "id": "T2",
+    "code": "RECENT_PRIOR",
+    "label": "近期索引前"
+   },
+   {
+    "id": "T3",
+    "code": "REMOTE_HISTORY",
+    "label": "远期史"
+   },
+   {
+    "id": "T4",
+    "code": "RESOLVED_DURING",
+    "label": "住院中已解决",
+    "definition": "retrieved/passed/removed during admission; still T1 positive"
+   },
+   {
+    "id": "T5",
+    "code": "FUTURE",
+    "label": "未来计划"
+   },
+   {
+    "id": "T6",
+    "code": "UNKNOWN",
+    "label": "不明"
+   }
+  ],
+  "experiencer": [
+   {
+    "id": "E1",
+    "code": "PATIENT",
+    "label": "患者本人"
+   },
+   {
+    "id": "E2",
+    "code": "OTHER",
+    "label": "他人",
+    "definition": "family history, spouse, mother"
+   },
+   {
+    "id": "E3",
+    "code": "UNKNOWN",
+    "label": "不明"
+   }
+  ],
+  "postop": [
+   {
+    "id": "P1",
+    "code": "NONE",
+    "label": "无术后语境"
+   },
+   {
+    "id": "P2",
+    "code": "PRE_OP",
+    "label": "术前"
+   },
+   {
+    "id": "P3",
+    "code": "POST_CHOLECYSTECTOMY",
+    "label": "胆囊切除后",
+    "definition": "status post cholecystectomy without residual stone context"
+   },
+   {
+    "id": "P4",
+    "code": "POST_EXPECTED_CHANGE",
+    "label": "预期术后改变"
+   },
+   {
+    "id": "P5",
+    "code": "RESIDUAL_RECURRENT",
+    "label": "残余或复发",
+    "definition": "retained stone, residual stone, recurrent"
+   },
+   {
+    "id": "P6",
+    "code": "UNKNOWN",
+    "label": "不明"
+   }
+  ],
+  "presentation": [
+   {
+    "id": "PR1",
+    "code": "SYMPTOMATIC",
+    "label": "明确有症状"
+   },
+   {
+    "id": "PR2",
+    "code": "ASYMPTOMATIC",
+    "label": "明确无症状"
+   },
+   {
+    "id": "PR3",
+    "code": "INCIDENTAL",
+    "label": "明确偶发"
+   },
+   {
+    "id": "PR4",
+    "code": "UNSPECIFIED",
+    "label": "未说明"
+   }
+  ]
+ },
+ "mapping": {
+  "primary": {
+   "positive_subtypes": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "positive_conditions": "assertion=POSITIVE and temporality in [CURRENT, RESOLVED_DURING] and experiencer in [PATIENT, UNKNOWN] and postop != POST_CHOLECYSTECTOMY_only",
+   "negative": "scoped definite NEGATIVE",
+   "not_forced_negative": [
+    "CONDITIONAL(probable)",
+    "unmentioned",
+    "REMOTE_HISTORY only",
+    "POST_CHOLECYSTECTOMY only",
+    "INDETERMINATE/UNABLE"
+   ]
+  },
+  "relaxed": {
+   "positive_conditions": "primary + CONDITIONAL(probable) merged into positive"
+  },
+  "boundary": {
+   "unmentioned": "separate layer, never negative",
+   "indeterminate": "best-case/worst-case bounds"
+  }
+ }
+}

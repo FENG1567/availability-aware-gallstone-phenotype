@@ -1,0 +1,5 @@
+﻿Contrast,Metric,Paired difference,95% patient-bootstrap CI,"Discordant cells, S4 only / comparator only",Exact McNemar p
+S4 minus S1,Sensitivity,+0.260,+0.196 to +0.324,47 / 0,1.42e-14
+S4 minus S1,Specificity,-0.081,-0.125 to -0.041,13 / 0,0.000244
+S4 minus S2,Sensitivity,+0.122,+0.077 to +0.171,22 / 0,4.77e-7
+S4 minus S2,Specificity,-0.062,-0.102 to -0.027,10 / 0,0.001953

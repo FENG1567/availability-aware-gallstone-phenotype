@@ -1,0 +1,9 @@
+﻿Audit set,Category,n,Interpretation
+False negatives,Negation scope,36,Primary candidate for a future R1.2; R1.1 unchanged
+False negatives,Dictionary gap,2,Exploratory error audit
+False negatives,History,1,Exploratory error audit
+False negatives,Conditional,1,Exploratory error audit
+False positives,Nonbiliary exclusion failure,9,Exploratory error audit
+False positives,Sludge/polyp ambiguity,6,Exploratory error audit
+False positives,Unclassified,14,No post-test modification
+False positives,Other minor classes,3,Arithmetic remainder

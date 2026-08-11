@@ -1,0 +1,6 @@
+﻿Sampling arm,Eligible frame,Review target before duplicate resolution,Inclusion probability,Analysis weight,Test n
+Q1,"5,317",514,0.096671,10.344,89
+Q2,"17,891",514,0.028730,34.807,100
+Q3,"2,278",514,0.225637,4.432,98
+Q4 abdominal-imaging risk subset,"1,104",514,0.465580,2.148,107
+Simple random sample,"28,363",400,0.014103,70.908,88

@@ -1,0 +1,3 @@
+﻿Population,Sensitivity,Specificity,PPV,NPV,Accuracy,F1,Weighted positive fraction,Effective sample size
+Primary at least one source,0.778 (0.700-0.853),0.781 (0.685-0.869),0.826 (0.747-0.897),0.724 (0.629-0.816),0.779 (0.718-0.837),0.802 (0.739-0.857),0.573,202.5
+Historical all-test,0.778 (0.702-0.855),0.816 (0.734-0.888),0.826 (0.746-0.898),0.766,0.796,0.802,Not primary,222.1

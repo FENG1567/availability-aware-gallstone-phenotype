@@ -1,0 +1,11 @@
+{
+  "n": 482,
+  "auroc": 0.8544289230006551,
+  "auprc": 0.791282171409429,
+  "brier": 0.16544642256009603,
+  "test_ece_original_unweighted_mean_across_nonempty_10_bins": 0.1272390319870062,
+  "test_ece_sample_weighted_10_equal_width_bins": 0.10473443596591601,
+  "development_ece_reported_in_frozen_model_card": 0.132,
+  "development_ece_bins": 8,
+  "interpretation": "0.127 and 0.132 refer to different splits/binning; they must not be presented as the same estimand."
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gallstone phenotype input",
+  "type": "object",
+  "required": [
+    "local_patient_id",
+    "local_encounter_id"
+  ],
+  "properties": {
+    "local_patient_id": {
+      "type": "string"
+    },
+    "local_encounter_id": {
+      "type": "string"
+    },
+    "local_document_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "document_source": {
+      "enum": [
+        "radiology",
+        "discharge",
+        null
+      ]
+    },
+    "document_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "section_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "raw_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "code_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "diagnosis_priority": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "diagnosis_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

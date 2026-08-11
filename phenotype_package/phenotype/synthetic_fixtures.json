@@ -1,0 +1,50 @@
+[
+ {
+  "text": "No gallstones are seen. The gallbladder is unremarkable.",
+  "T1": "negative"
+ },
+ {
+  "text": "Multiple gallstones are present within the gallbladder.",
+  "T1": "positive"
+ },
+ {
+  "text": "Status post cholecystectomy. No residual stones.",
+  "T1": "negative"
+ },
+ {
+  "text": "History of cholelithiasis. No current gallstones identified.",
+  "T1": "negative"
+ },
+ {
+  "text": "Common bile duct stone with dilation, status post ERCP stone extraction today.",
+  "T1": "positive"
+ },
+ {
+  "text": "Rule out choledocholithiasis. CBD is normal in caliber.",
+  "T1": "indeterminate"
+ },
+ {
+  "text": "Acute cholecystitis without evidence of gallstones.",
+  "T1": "negative"
+ },
+ {
+  "text": "Biliary sludge within the gallbladder.",
+  "T1": "positive"
+ },
+ {
+  "text": "Family history of gallstones. No personal history.",
+  "T1": "negative"
+ },
+ {
+  "text": "The ultrasound is nondiagnostic due to overlying bowel gas; gallbladder not visualized.",
+  "T1": "indeterminate"
+ },
+ {
+  "text": "Renal calculi noted in the left kidney; gallbladder is normal.",
+  "T1": "negative"
+ },
+ {
+  "text": "Pancreatic duct stone with chronic pancreatitis.",
+  "T1": "negative"
+ }
+]

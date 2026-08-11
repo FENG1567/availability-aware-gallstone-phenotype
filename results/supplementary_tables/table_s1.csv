@@ -1,0 +1,8 @@
+﻿State,Operational meaning,Analysis treatment
+AVAILABLE_POSITIVE,A target source contains current or resolved positive gallstone evidence,Positive; State flags retained
+AVAILABLE_EXPLICIT_NEGATIVE,A target source contains an in-scope explicit negation,Nonpositive; Included in definite-state analysis
+AVAILABLE_NOT_MENTIONED,A target source exists but gallstone status is not mentioned,Separate state; not called disease-negative
+UNAVAILABLE,Neither target radiology nor target discharge source exists,Unevaluable for primary text classification; excluded from primary population
+HISTORICAL_ONLY,Only prior gallstone disease is documented,Separate state; Operationally nonpositive
+POSTOPERATIVE_ONLY,Only post-procedure state is documented,Separate state; Operationally nonpositive
+INDETERMINATE,Conditional or insufficient evidence cannot be resolved,Separate state; Operationally nonpositive

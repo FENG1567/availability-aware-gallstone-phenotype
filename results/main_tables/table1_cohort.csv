@@ -1,0 +1,7 @@
+﻿Stage,Admissions,Patients,Definition
+Source extract,"546,028",Not identifiable from available submission files,Before time-validity exclusion
+Valid adult universe,"545,853","223,382",175 invalid/conflicting admission-discharge times excluded
+Patient-level candidate frame,"28,363","28,363",One earliest qualifying index admission per candidate patient
+Reviewed sample,"2,456","2,456","Development 1,484; tuning 490; test 482"
+Primary locked test,393,393,At least one target text source
+Dual-source locked test,342,342,Both target text sources

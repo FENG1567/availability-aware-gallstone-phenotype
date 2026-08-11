@@ -1,0 +1,7 @@
+# thresholds.yaml - stage5 (frozen)
+version: R1
+frozen_date_utc: 2026-08-09T21:26:15Z
+rule_baseline: hard rule (no threshold); positive = any POS hit in S1_OR_S2 within index window
+threshold_selection_target: 'fix sens>=0.90, maximize PPV (tune set only)'
+model_threshold_exploratory_only: 0.500
+model_status: exploratory_only (not in main phenotype)

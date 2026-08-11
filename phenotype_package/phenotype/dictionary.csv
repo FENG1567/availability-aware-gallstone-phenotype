@@ -1,0 +1,42 @@
+category,term,variants,note
+ENTITY_STONE,gallstone,"gallstones, gall stone, gall stones, gs, stone, stones",gallbladder stone; bare 'stone(s)' requires exclusion-context filtering (renal/pancreatic/bladder/appendiceal)
+ENTITY_CHOLELITHIASIS,cholelithiasis,"cholelithias, cholelithiases",gallbladder stone disease
+ENTITY_CHOLELITH,cholelith,choleliths,stone in biliary tree
+ENTITY_CHOLECYSTOLITHIASIS,cholecystolithiasis,cholecystolith,gallbladder stone
+ENTITY_CHOLEDOCHOLITHIASIS,choledocholithiasis,"choledocholith, choledocholiths",CBD stone
+ENTITY_HEPATOLITHIASIS,hepatolithiasis,hepatolith,intrahepatic duct stone
+ENTITY_MICROLITHIASIS,microlithiasis,"microlith, microliths, microcalculi",tiny stones
+ENTITY_CALCULUS_GB,gallbladder calculus,"gb calculus, calculus of gallbladder, gallbladder calculi, calculi in the gallbladder, calculus within the gallbladder",
+ENTITY_CALCULUS_BILLIARY,biliary calculus,"biliary calculi, calculus of the biliary tree, biliary tract calculi",
+ENTITY_CALCULUS_CBD,cbd calculus,"common bile duct calculus, calculus of the common bile duct, cbd calculi, common duct stone, common bile duct stone, cbd stone, distal cbd stone",
+ENTITY_CALCULUS_CYSTIC,cystic duct calculus,"cystic duct stone, calculus of the cystic duct, cystic duct calculi",
+ENTITY_CALCULUS_HEPATIC,hepatic duct calculus,"hepatic duct stone, right hepatic duct stone, left hepatic duct stone, common hepatic duct stone, calculus of the hepatic duct",
+ENTITY_CALCULUS_INTRAHEPATIC,intrahepatic duct stone,"intrahepatic stone, intrahepatic calculi, calculus of intrahepatic duct",
+ENTITY_SLUDGE,biliary sludge,"sludge, gallbladder sludge, gb sludge, biliary sludge, sludge within the gallbladder",S7; counts as positive per ontology but not as stone S1
+ENTITY_STONE,bile duct stone,"bile duct stones, stone in the bile duct, stones in the bile duct",
+ANATOMY_GB,gallbladder,"gb, gall bladder",
+ANATOMY_CBD,common bile duct,"cbd, distal common bile duct, proximal common bile duct",
+ANATOMY_CYSTIC,cystic duct,,
+ANATOMY_HEPATIC,hepatic duct,"common hepatic duct, right hepatic duct, left hepatic duct, chd, rhd, lhd",
+ANATOMY_INTRAHEPATIC,intrahepatic,"intrahepatic ducts, intrahepatic biliary",
+ANATOMY_BILLIARY,biliary,"bile duct, biliary tree, biliary ducts, extrahepatic bile duct",
+NEG,no evidence of,"no evidence for, no sign of, no signs of, without evidence of",
+NEG,no,"none, absent, without, not identified, not seen, no visible, no definite, no obvious, no gross, no discrete",
+NEG,negative,"negative for, unremarkable, normal",unremarkable/normal are neutral-not-negative per codebook; flagged context
+HIST,history of,"h/o, past medical history, pmh, previously, prior, remote, longstanding, chronic history",
+FAM,family history,"fhx, mother, father, sister, brother, grandmother, grandfather, relative",
+COND,rule out,"r/o, query, questionable, ? , possible, suspected, suspicious, suspicious for, may represent, may be, could be, versus, vs, differential, cannot exclude, cannot rule out, consider",
+COMP,comparison,"compared to, as before, unchanged, interval, prior examination, prior study, previous study, old study",
+POSTOP,status post,"s/p, post, after, following, underwent",context: cholecystectomy
+RESOLVED,removed,"extracted, retrieved, passed, expelled, cleared, resolution, resolved, status post extraction, stone extraction, was removed, were removed, removed today, removed during",
+COPYFWD,copy forward,"copy forward, copied from, copied forward, c/f, ct fwd",discharge summary copy-forward marker
+EXCL,renal stone,"renal calculus, kidney stone, renal calculi, kidney stones, nephrolithiasis, renal colic, ureteral stone, ureterolithiasis, staghorn",
+EXCL,bladder stone,"bladder stones, urinary bladder stone, urinary bladder calculi, vesical stone, bladder calculus",
+EXCL,salivary stone,"sialolithiasis, submandibular stone, parotid stone",
+EXCL,appendicolith,"appendicoliths, appendiceal fecalith",
+EXCL,fecalith,"fecaliths, faecalith",
+EXCL,pancreatic stone,"pancreatic duct stone, pancreatic calculi, pancreas stone, main pancreatic duct stone",
+EXCL,polyp,"polyps, polypoid lesion, polypoid",
+EXCL,adenomyomatosis,adenomyomatosis of the gallbladder,
+EXCL,porcelain gallbladder,"porcelain gall bladder, calcified gallbladder",
+EXCL,acalculous cholecystitis,"acalculous, without stones, no stones",acalculous cholecystitis must NOT be counted as calculous

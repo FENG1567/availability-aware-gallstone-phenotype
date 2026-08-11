@@ -1,0 +1,10 @@
+﻿Metric,R1.1 S4,TF-IDF logistic regression
+Sensitivity,0.801,0.866
+Specificity,0.886,0.630
+PPV,0.834,0.626
+False positives,32,104
+AUROC / AUPRC,Not probabilistic,0.854 / 0.791
+Brier score,Not probabilistic,0.165
+Locked-test ECE,Not probabilistic,"0.127, 10 equal-width bins, unweighted mean absolute nonempty-bin gap"
+Development ECE,Not probabilistic,"0.132, eight bins"
+Decision,Primary phenotype,Exploratory appendix only
