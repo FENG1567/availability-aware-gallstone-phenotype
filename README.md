@@ -46,7 +46,7 @@ python src/analysis/availability_aware_reanalysis.py \
 ```
 The required columns and expected outputs are documented in `REPRODUCIBILITY.md`. Do not commit the restricted input or any derived patient-level file.
 ## Interpretation boundary
-The reported phenotype metrics quantify classification against the study's operational proxy reference standard; they are not estimates of clinical diagnostic accuracy against an independent clinical gold standard. Analyses in eICU, NWICU, and SICdb assess whether the frozen structured ICD concept set can be executed in different data models. They do not constitute external validation of the radiology and discharge-text phenotype. HiRID is reported as not applicable because the required diagnosis and target-text fields are unavailable. Missing target text is represented as `UNAVAILABLE`, not as a negative phenotype result.
+Analyses in eICU, NWICU, and SICdb assess whether the frozen structured ICD concept set can be executed in different data models. They do not constitute external validation of the radiology and discharge-text phenotype. HiRID is reported as not applicable because the required diagnosis and target-text fields are unavailable. Missing target text is represented as `UNAVAILABLE`, not as a negative phenotype result.
 
 ## Data and code availability
 MIMIC-IV, MIMIC-IV-Note, eICU, NWICU, SICdb, and HiRID remain subject to their custodians' access conditions. This repository redistributes only code, schemas, synthetic examples, and non-identifying aggregate results. See `DATA_AND_PRIVACY.md` before use.

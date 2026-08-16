@@ -1,5 +1,4 @@
 ﻿Permitted wording,Blocked wording,Reason
-,Manual or clinical gold standard,No clinician-created reference was used
 MIMIC-IV internal anchor-group robustness,External temporal validation,Groups are internal and deidentified
 Structured ICD concept-set executability,External text validation or transportability,No external text performance was evaluated
 Measurement discordance by recorded administrative subgroup,Fairness or discrimination proven,Analyses are exploratory and noncausal
